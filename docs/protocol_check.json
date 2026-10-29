@@ -1,0 +1,55 @@
+{
+  "scope": "Offline car1 transmitter -> car2 receiver using fake seekfree UART; no hardware execution",
+  "signed_round_trips": [
+    {
+      "input_wheel_targets": [
+        1000,
+        -1200,
+        0
+      ],
+      "frame_length": 13,
+      "decoded": [
+        2,
+        1,
+        4,
+        1000,
+        -1200,
+        0
+      ]
+    },
+    {
+      "input_wheel_targets": [
+        -32768,
+        32767,
+        -1
+      ],
+      "frame_length": 13,
+      "decoded": [
+        2,
+        1,
+        4,
+        -32768,
+        32767,
+        -1
+      ]
+    },
+    {
+      "input_wheel_targets": [
+        0,
+        0,
+        0
+      ],
+      "frame_length": 13,
+      "decoded": [
+        2,
+        1,
+        4,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "corrupted_checksum_rejected": true,
+  "empty_receive_ignored": true
+}

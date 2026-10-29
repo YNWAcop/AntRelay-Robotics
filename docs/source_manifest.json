@@ -1,0 +1,550 @@
+{
+  "archive_sha256": "3f8009958cefab773d749cc99eba44aad0f06382c540ce7079cd3116ebd31bc2",
+  "selection": "有imu only; root files -> car1, car2 subtree -> car2",
+  "files": [
+    {
+      "source": "最终代码.zip/最终代码/有imu/actions.py",
+      "repository_path": "car1/actions.py",
+      "source_sha256": "2f6b53e369adda4a942eb1d8d0ef6a1e55b453f08a5e743816f99ac21b397809",
+      "size_bytes": 24029,
+      "repository_sha256": "2f6b53e369adda4a942eb1d8d0ef6a1e55b453f08a5e743816f99ac21b397809",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/chy_debug.py",
+      "repository_path": "car1/chy_debug.py",
+      "source_sha256": "6acac692bf020a6fbbefe3564ac1f118ebe82e81c3ac0f7c184401113b995b85",
+      "size_bytes": 1579,
+      "repository_sha256": "6acac692bf020a6fbbefe3564ac1f118ebe82e81c3ac0f7c184401113b995b85",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/config.py",
+      "repository_path": "car1/config.py",
+      "source_sha256": "265af64a996e97de81e7e31db201ebd40fa607f682f4d2e711293c225aaf1ad8",
+      "size_bytes": 10388,
+      "repository_sha256": "265af64a996e97de81e7e31db201ebd40fa607f682f4d2e711293c225aaf1ad8",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/debug_vision_chy.py",
+      "repository_path": "car1/debug_vision_chy.py",
+      "source_sha256": "6acac692bf020a6fbbefe3564ac1f118ebe82e81c3ac0f7c184401113b995b85",
+      "size_bytes": 1579,
+      "repository_sha256": "6acac692bf020a6fbbefe3564ac1f118ebe82e81c3ac0f7c184401113b995b85",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/encoder.py",
+      "repository_path": "car1/encoder.py",
+      "source_sha256": "7afc05945be44a6a3a6a82a7521d9d292fb230b4414c1b067844a541bc936c56",
+      "size_bytes": 914,
+      "repository_sha256": "7afc05945be44a6a3a6a82a7521d9d292fb230b4414c1b067844a541bc936c56",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/guide.py",
+      "repository_path": "car1/guide.py",
+      "source_sha256": "32e6ebe06e604ea34b465e92291d61e62ab69d570905119b15f6cdd9b2b48f8a",
+      "size_bytes": 10242,
+      "repository_sha256": "32e6ebe06e604ea34b465e92291d61e62ab69d570905119b15f6cdd9b2b48f8a",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/imu.py",
+      "repository_path": "car1/imu.py",
+      "source_sha256": "dc0d4f2cb5a203342d87232b55f5a8e377e30306880722a07e57a1de43ebe2d5",
+      "size_bytes": 12760,
+      "repository_sha256": "dc0d4f2cb5a203342d87232b55f5a8e377e30306880722a07e57a1de43ebe2d5",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/main.py",
+      "repository_path": "car1/main.py",
+      "source_sha256": "2abd350b21fcea7e3912d2ca67fabb65266e5c48c621f0962d950f0039caea64",
+      "size_bytes": 8357,
+      "repository_sha256": "2abd350b21fcea7e3912d2ca67fabb65266e5c48c621f0962d950f0039caea64",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/motor.py",
+      "repository_path": "car1/motor.py",
+      "source_sha256": "ef99f1975e9b3083a7d5c3082b1c5013efeec38cffcb71d65287a0bc32bf0672",
+      "size_bytes": 3547,
+      "repository_sha256": "ef99f1975e9b3083a7d5c3082b1c5013efeec38cffcb71d65287a0bc32bf0672",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/odometry.py",
+      "repository_path": "car1/odometry.py",
+      "source_sha256": "7cb177247c7ac6a9f34cb65959b137c95fd1a20bf6970038968a14304a15992f",
+      "size_bytes": 3066,
+      "repository_sha256": "7cb177247c7ac6a9f34cb65959b137c95fd1a20bf6970038968a14304a15992f",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/pid.py",
+      "repository_path": "car1/pid.py",
+      "source_sha256": "238fe4d7ce2379ea7ebe3df72ec12e782e53e14a7bff9467a03cc520c49cc56a",
+      "size_bytes": 1168,
+      "repository_sha256": "238fe4d7ce2379ea7ebe3df72ec12e782e53e14a7bff9467a03cc520c49cc56a",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/system.py",
+      "repository_path": "car1/system.py",
+      "source_sha256": "13361b9cb4d04f7beee3c4d186e235deb19c844a7bc99883c36103fbeadd3218",
+      "size_bytes": 6609,
+      "repository_sha256": "13361b9cb4d04f7beee3c4d186e235deb19c844a7bc99883c36103fbeadd3218",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/task_runner.py",
+      "repository_path": "car1/task_runner.py",
+      "source_sha256": "d5e2ca75b945fd2d847e285796f8089e3cc8acba32e7dc15a498fef68f571c91",
+      "size_bytes": 6549,
+      "repository_sha256": "d5e2ca75b945fd2d847e285796f8089e3cc8acba32e7dc15a498fef68f571c91",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/vision.py",
+      "repository_path": "car1/vision.py",
+      "source_sha256": "570f9b7443fc3fa6d88182754837cc4ae4b4918f6b6797904133bcd5ffe16e60",
+      "size_bytes": 18513,
+      "repository_sha256": "570f9b7443fc3fa6d88182754837cc4ae4b4918f6b6797904133bcd5ffe16e60",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/wireless.py",
+      "repository_path": "car1/wireless.py",
+      "source_sha256": "9ad473d571f17bff9b9e4c6beb00fb177c71fad865f8840c77ebec786dbb8d21",
+      "size_bytes": 5823,
+      "repository_sha256": "9ad473d571f17bff9b9e4c6beb00fb177c71fad865f8840c77ebec786dbb8d21",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/car2/actions.py",
+      "repository_path": "car2/actions.py",
+      "source_sha256": "9c93abd07c46378b30e2f6c01c37a41778ef46b9b039daee33bff1522ce47d30",
+      "size_bytes": 12281,
+      "repository_sha256": "9c93abd07c46378b30e2f6c01c37a41778ef46b9b039daee33bff1522ce47d30",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/car2/config.py",
+      "repository_path": "car2/config.py",
+      "source_sha256": "338e9e4fb25d6251d39ff42b0e82d847a61702293b579b0d3ef9f7617bef929e",
+      "size_bytes": 9783,
+      "repository_sha256": "338e9e4fb25d6251d39ff42b0e82d847a61702293b579b0d3ef9f7617bef929e",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/car2/encoder.py",
+      "repository_path": "car2/encoder.py",
+      "source_sha256": "7afc05945be44a6a3a6a82a7521d9d292fb230b4414c1b067844a541bc936c56",
+      "size_bytes": 914,
+      "repository_sha256": "7afc05945be44a6a3a6a82a7521d9d292fb230b4414c1b067844a541bc936c56",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/car2/follow_correct.py",
+      "repository_path": "car2/follow_correct.py",
+      "source_sha256": "6a19eed54b89194bd3e527e39c25b4d60a92da86a794c215c804446aca29e00e",
+      "size_bytes": 6518,
+      "repository_sha256": "6a19eed54b89194bd3e527e39c25b4d60a92da86a794c215c804446aca29e00e",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/car2/guide.py",
+      "repository_path": "car2/guide.py",
+      "source_sha256": "4f42c26160393dd1e974c65a25a1d6065d4ceb502878c3a923995b485da45def",
+      "size_bytes": 7421,
+      "repository_sha256": "4f42c26160393dd1e974c65a25a1d6065d4ceb502878c3a923995b485da45def",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/car2/imu.py",
+      "repository_path": "car2/imu.py",
+      "source_sha256": "ca84250aa2257f1003321cdce062205eb767e78cc41f4d03d99b90e61ac73d67",
+      "size_bytes": 10707,
+      "repository_sha256": "ca84250aa2257f1003321cdce062205eb767e78cc41f4d03d99b90e61ac73d67",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/car2/ir_vision.py",
+      "repository_path": "car2/ir_vision.py",
+      "source_sha256": "680b12157b96c2537767ef454c5f5d3a4ddcef34115fc9b06c8194faaf69acac",
+      "size_bytes": 3284,
+      "repository_sha256": "680b12157b96c2537767ef454c5f5d3a4ddcef34115fc9b06c8194faaf69acac",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/car2/main.py",
+      "repository_path": "car2/main.py",
+      "source_sha256": "85d0e7fe0a8a64d351beba17c6dc5c37d77b0e33cfd16245be049392f4e1182f",
+      "size_bytes": 1184,
+      "repository_sha256": "85d0e7fe0a8a64d351beba17c6dc5c37d77b0e33cfd16245be049392f4e1182f",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/car2/motor.py",
+      "repository_path": "car2/motor.py",
+      "source_sha256": "ef99f1975e9b3083a7d5c3082b1c5013efeec38cffcb71d65287a0bc32bf0672",
+      "size_bytes": 3547,
+      "repository_sha256": "ef99f1975e9b3083a7d5c3082b1c5013efeec38cffcb71d65287a0bc32bf0672",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/car2/mpu.py",
+      "repository_path": "car2/mpu.py",
+      "source_sha256": "4920a9de6b7472d876470e81cc0b850636f7331bb1c9c5536e2f708001184ca6",
+      "size_bytes": 5150,
+      "repository_sha256": "4920a9de6b7472d876470e81cc0b850636f7331bb1c9c5536e2f708001184ca6",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/car2/odometry.py",
+      "repository_path": "car2/odometry.py",
+      "source_sha256": "35649f89ad65ecc4dbbd33a3305d6cf6abbade2908b8a3b659f0708704f1e805",
+      "size_bytes": 2980,
+      "repository_sha256": "35649f89ad65ecc4dbbd33a3305d6cf6abbade2908b8a3b659f0708704f1e805",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/car2/parallel_pid.py",
+      "repository_path": "car2/parallel_pid.py",
+      "source_sha256": "a947f724011f771f9c200a305cf30746c1633c9e87dc7dd63ff9f3825241d8b7",
+      "size_bytes": 9277,
+      "repository_sha256": "a947f724011f771f9c200a305cf30746c1633c9e87dc7dd63ff9f3825241d8b7",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/car2/pid.py",
+      "repository_path": "car2/pid.py",
+      "source_sha256": "238fe4d7ce2379ea7ebe3df72ec12e782e53e14a7bff9467a03cc520c49cc56a",
+      "size_bytes": 1168,
+      "repository_sha256": "238fe4d7ce2379ea7ebe3df72ec12e782e53e14a7bff9467a03cc520c49cc56a",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/car2/system.py",
+      "repository_path": "car2/system.py",
+      "source_sha256": "d7420880560db935ef0d88f3a554868e73df410e15e825c0d9bfc4878e14a2ff",
+      "size_bytes": 11236,
+      "repository_sha256": "d7420880560db935ef0d88f3a554868e73df410e15e825c0d9bfc4878e14a2ff",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/car2/vision.py",
+      "repository_path": "car2/vision.py",
+      "source_sha256": "9fd78275751789e754bcbbcd877c593934d58f82d70df750fbdf7be7b6cdca3c",
+      "size_bytes": 5822,
+      "repository_sha256": "9fd78275751789e754bcbbcd877c593934d58f82d70df750fbdf7be7b6cdca3c",
+      "modified_on_import": false
+    },
+    {
+      "source": "最终代码.zip/最终代码/有imu/car2/wireless.py",
+      "repository_path": "car2/wireless.py",
+      "source_sha256": "955fd51612dca26c09049a33b30b9e49f9d59f1da07f957eba7d1a00795de7fe",
+      "size_bytes": 5923,
+      "repository_sha256": "955fd51612dca26c09049a33b30b9e49f9d59f1da07f957eba7d1a00795de7fe",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/add_post_processing_32.dll",
+      "repository_path": "vision/training/add_post_processing_32.dll",
+      "source_sha256": "ff794f5ec07d6865544f8169ba9e5bd91360472117bda28484a43bc7f9e3c987",
+      "size_bytes": 1583616,
+      "repository_sha256": "ff794f5ec07d6865544f8169ba9e5bd91360472117bda28484a43bc7f9e3c987",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/add_post_processing_64.dll",
+      "repository_path": "vision/training/add_post_processing_64.dll",
+      "source_sha256": "b976f229d0a27aa1299cd639291e3e70cfbadc4b2c64e42f52902d24d4c99c97",
+      "size_bytes": 2897920,
+      "repository_sha256": "b976f229d0a27aa1299cd639291e3e70cfbadc4b2c64e42f52902d24d4c99c97",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/add_post_processing_64.so",
+      "repository_path": "vision/training/add_post_processing_64.so",
+      "source_sha256": "66a65e00969d93dd76af8d2b469823d5ca36ef114a5c7d9f29370defac97571b",
+      "size_bytes": 7957000,
+      "repository_sha256": "66a65e00969d93dd76af8d2b469823d5ca36ef114a5c7d9f29370defac97571b",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/calc_mAP.py",
+      "repository_path": "vision/training/calc_mAP.py",
+      "source_sha256": "fea295745c93dcdb938f69149e947c2141ea30a6a2bb7a57c7852816151682c0",
+      "size_bytes": 38646,
+      "repository_sha256": "fea295745c93dcdb938f69149e947c2141ea30a6a2bb7a57c7852816151682c0",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/config.cfg",
+      "repository_path": "vision/training/config.cfg",
+      "source_sha256": "4b2daeb9b3f02717fbe07263ce49f21c98c1fba89cb6c3c10b7e4b81e3673c90",
+      "size_bytes": 510,
+      "repository_sha256": "e148e8d75be793ced6e61b83a6a13951fbafd5ca95c830c1099fc680027101a1",
+      "modified_on_import": true
+    },
+    {
+      "source": "yolo3_smartcar/convertxml.py",
+      "repository_path": "vision/training/convertxml.py",
+      "source_sha256": "80edf16be1659df6bf0191eda6775be2f2cb2c420f3f50714690fdc7379cb25d",
+      "size_bytes": 6954,
+      "repository_sha256": "80edf16be1659df6bf0191eda6775be2f2cb2c420f3f50714690fdc7379cb25d",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/detect.py",
+      "repository_path": "vision/training/detect.py",
+      "source_sha256": "64b65ba44b24c5acedc0c62b905313723fb28dc37069ef1f77c38b6bbe124a79",
+      "size_bytes": 2067,
+      "repository_sha256": "64b65ba44b24c5acedc0c62b905313723fb28dc37069ef1f77c38b6bbe124a79",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/detect1.py",
+      "repository_path": "vision/training/detect1.py",
+      "source_sha256": "663e5e8e6dc1083c5d0955ad2a889df60e33e1d55c7a3449c224c19bc910c32c",
+      "size_bytes": 5761,
+      "repository_sha256": "663e5e8e6dc1083c5d0955ad2a889df60e33e1d55c7a3449c224c19bc910c32c",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/evaluate.py",
+      "repository_path": "vision/training/evaluate.py",
+      "source_sha256": "43c4220f245a9989f8975269bff9f1dd40ada1806a118f34cd7b62c9c34d8439",
+      "size_bytes": 12419,
+      "repository_sha256": "43c4220f245a9989f8975269bff9f1dd40ada1806a118f34cd7b62c9c34d8439",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/kmeans.py",
+      "repository_path": "vision/training/kmeans.py",
+      "source_sha256": "230931f4b81298214c7f2a9ecc653f2c53e9cd0e6d8d06b992113dcfa09c74a7",
+      "size_bytes": 4853,
+      "repository_sha256": "230931f4b81298214c7f2a9ecc653f2c53e9cd0e6d8d06b992113dcfa09c74a7",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/model_resnet.py",
+      "repository_path": "vision/training/model_resnet.py",
+      "source_sha256": "f6b2a30ea06065a5aa543d805e8e4da3a76a7deac514441d3097c3524e282bec",
+      "size_bytes": 38025,
+      "repository_sha256": "f6b2a30ea06065a5aa543d805e8e4da3a76a7deac514441d3097c3524e282bec",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/requirements.txt",
+      "repository_path": "vision/training/requirements.txt",
+      "source_sha256": "b961912c9b840351e0746890503695b517d4696e2b26fe00b825755a7c25b72d",
+      "size_bytes": 92,
+      "repository_sha256": "b961912c9b840351e0746890503695b517d4696e2b26fe00b825755a7c25b72d",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/tflite_add_post_processing.py",
+      "repository_path": "vision/training/tflite_add_post_processing.py",
+      "source_sha256": "187d457d374ac222982d0dba92d229f1dcaa5c71a5c3c3180792b57dda1d2558",
+      "size_bytes": 964,
+      "repository_sha256": "187d457d374ac222982d0dba92d229f1dcaa5c71a5c3c3180792b57dda1d2558",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/train.py",
+      "repository_path": "vision/training/train.py",
+      "source_sha256": "ab4fe8c9a0b9342caf8404764576a3dd317c65eec34c9c11cefb80c9241d0a18",
+      "size_bytes": 13215,
+      "repository_sha256": "ab4fe8c9a0b9342caf8404764576a3dd317c65eec34c9c11cefb80c9241d0a18",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/utils.py",
+      "repository_path": "vision/training/utils.py",
+      "source_sha256": "98641fe8873c1855ee04a9f8e910bdfcf8cd77852b206127693f56dbacd38e09",
+      "size_bytes": 8030,
+      "repository_sha256": "98641fe8873c1855ee04a9f8e910bdfcf8cd77852b206127693f56dbacd38e09",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/voc_convertor.py",
+      "repository_path": "vision/training/voc_convertor.py",
+      "source_sha256": "c28c5cf9edd5eebb257f26b68f5e6b3b6e371f12989411544c97743154364669",
+      "size_bytes": 3066,
+      "repository_sha256": "c28c5cf9edd5eebb257f26b68f5e6b3b6e371f12989411544c97743154364669",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/yolo3_anchors.txt",
+      "repository_path": "vision/training/yolo3_anchors.txt",
+      "source_sha256": "a7f98f47e8a0999f386a0c073a18f6f343523dff19e23d6169d459c6f9a52359",
+      "size_bytes": 16,
+      "repository_sha256": "a7f98f47e8a0999f386a0c073a18f6f343523dff19e23d6169d459c6f9a52359",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/yolo3_iou_smartcar_final.tflite",
+      "repository_path": "vision/training/yolo3_iou_smartcar_final.tflite",
+      "source_sha256": "1e567084ce6ec6b3c055ea2e7b82032d1d2a3e489cbb6cd6265c8436f5c661c0",
+      "size_bytes": 105992,
+      "repository_sha256": "1e567084ce6ec6b3c055ea2e7b82032d1d2a3e489cbb6cd6265c8436f5c661c0",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/yolo3_iou_smartcar_final_with_post_processing.tflite",
+      "repository_path": "vision/training/yolo3_iou_smartcar_final_with_post_processing.tflite",
+      "source_sha256": "40ea0ec3ca574e6b6239b9feb9cbc87d866883b0be35b7aa3ae3d72775638384",
+      "size_bytes": 106864,
+      "repository_sha256": "40ea0ec3ca574e6b6239b9feb9cbc87d866883b0be35b7aa3ae3d72775638384",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/ReadME.md",
+      "repository_path": "vision/training/UPSTREAM_README.md",
+      "source_sha256": "2af3bedc69d9bae3586c01cad53d375796f54fc2137c93c1c5a8dc4d91a00824",
+      "size_bytes": 849,
+      "repository_sha256": "2af3bedc69d9bae3586c01cad53d375796f54fc2137c93c1c5a8dc4d91a00824",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/image/ReadME\\1677206306598.png",
+      "repository_path": "vision/training/image/ReadME/1677206306598.png",
+      "source_sha256": "5570db98918bcaa34221d4fe5ece37e53bcc1dc15d0d63c03a108287c1b40c4c",
+      "size_bytes": 42962,
+      "repository_sha256": "5570db98918bcaa34221d4fe5ece37e53bcc1dc15d0d63c03a108287c1b40c4c",
+      "modified_on_import": false
+    },
+    {
+      "source": "yolo3_smartcar/image/ReadME\\1677206771180.png",
+      "repository_path": "vision/training/image/ReadME/1677206771180.png",
+      "source_sha256": "ba25d1600864eeceb398a6bcb41f65e3d46a4154863c5d3b795e7015ac9f442d",
+      "size_bytes": 25646,
+      "repository_sha256": "ba25d1600864eeceb398a6bcb41f65e3d46a4154863c5d3b795e7015ac9f442d",
+      "modified_on_import": false
+    },
+    {
+      "source": "object-detection-augmentation-lighting/generate_cool_white_lighting.py",
+      "repository_path": "vision/augmentation/generate_cool_white_lighting.py",
+      "source_sha256": "6c8b9e61cde5d68ba74703ea11412a0ed0c98a45c851ce28718d9ef9f787fd8d",
+      "size_bytes": 12920,
+      "repository_sha256": "99f118300f98b2942def1a9b7e6257d29ca9f06f24d6bcbb7a7bad1887d94e74",
+      "modified_on_import": true
+    },
+    {
+      "source": "object-detection-augmentation-lighting/generate_get_random_data.py",
+      "repository_path": "vision/augmentation/generate_get_random_data.py",
+      "source_sha256": "6aa2585effb482998704c8350890a642e8f6390b03ca7c6f282b0921c83363c5",
+      "size_bytes": 4373,
+      "repository_sha256": "6aa2585effb482998704c8350890a642e8f6390b03ca7c6f282b0921c83363c5",
+      "modified_on_import": false
+    },
+    {
+      "source": "object-detection-augmentation-lighting/generate_mixup.py",
+      "repository_path": "vision/augmentation/generate_mixup.py",
+      "source_sha256": "39dae8fad55963d21923d071727aab726a68507c754b81f94502e066daabfd92",
+      "size_bytes": 4951,
+      "repository_sha256": "39dae8fad55963d21923d071727aab726a68507c754b81f94502e066daabfd92",
+      "modified_on_import": false
+    },
+    {
+      "source": "object-detection-augmentation-lighting/generate_mosaic.py",
+      "repository_path": "vision/augmentation/generate_mosaic.py",
+      "source_sha256": "9059e4bbcba763cc59bfba1fb50ce5bc9e0302802a10e2edcf7e264be48f629b",
+      "size_bytes": 4265,
+      "repository_sha256": "9059e4bbcba763cc59bfba1fb50ce5bc9e0302802a10e2edcf7e264be48f629b",
+      "modified_on_import": false
+    },
+    {
+      "source": "object-detection-augmentation-lighting/test_get_random_data.py",
+      "repository_path": "vision/augmentation/test_get_random_data.py",
+      "source_sha256": "284be5ab320860ee14676464e375838b2060e48952c7263ef3401f07d4f9f200",
+      "size_bytes": 2377,
+      "repository_sha256": "284be5ab320860ee14676464e375838b2060e48952c7263ef3401f07d4f9f200",
+      "modified_on_import": false
+    },
+    {
+      "source": "object-detection-augmentation-lighting/test_mixup.py",
+      "repository_path": "vision/augmentation/test_mixup.py",
+      "source_sha256": "1cd827e94d51d9bbd6da767a0c8e76f0d42d60f3add75f4b83c3b1d60ec35c54",
+      "size_bytes": 2601,
+      "repository_sha256": "1cd827e94d51d9bbd6da767a0c8e76f0d42d60f3add75f4b83c3b1d60ec35c54",
+      "modified_on_import": false
+    },
+    {
+      "source": "object-detection-augmentation-lighting/test_mosaic.py",
+      "repository_path": "vision/augmentation/test_mosaic.py",
+      "source_sha256": "170b374aca34ff23aa48bbb00f51382bac81e3114d6ebf7d7969fafbc47ed061",
+      "size_bytes": 2396,
+      "repository_sha256": "170b374aca34ff23aa48bbb00f51382bac81e3114d6ebf7d7969fafbc47ed061",
+      "modified_on_import": false
+    },
+    {
+      "source": "object-detection-augmentation-lighting/utils/random_data.py",
+      "repository_path": "vision/augmentation/utils/random_data.py",
+      "source_sha256": "085219d63636b9851df62f8a4401eb8831e099bdc668b8b7ac6f263bf898a123",
+      "size_bytes": 17388,
+      "repository_sha256": "085219d63636b9851df62f8a4401eb8831e099bdc668b8b7ac6f263bf898a123",
+      "modified_on_import": false
+    },
+    {
+      "source": "object-detection-augmentation-lighting/utils/utils.py",
+      "repository_path": "vision/augmentation/utils/utils.py",
+      "source_sha256": "2b9870ae8eef2534121af8f8de07ec855a0aa3a0d1a0bb67f076474bc8a39ad7",
+      "size_bytes": 1346,
+      "repository_sha256": "2b9870ae8eef2534121af8f8de07ec855a0aa3a0d1a0bb67f076474bc8a39ad7",
+      "modified_on_import": false
+    },
+    {
+      "source": "object-detection-augmentation-lighting/LICENSE",
+      "repository_path": "vision/augmentation/LICENSE",
+      "source_sha256": "e7c96e287e2eb0e8934ff56be98642d6ba7369a98bf9d64c7e3ec7b449b56873",
+      "size_bytes": 1068,
+      "repository_sha256": "e7c96e287e2eb0e8934ff56be98642d6ba7369a98bf9d64c7e3ec7b449b56873",
+      "modified_on_import": false
+    },
+    {
+      "source": "object-detection-augmentation-lighting/README.md",
+      "repository_path": "vision/augmentation/UPSTREAM_README.md",
+      "source_sha256": "65de86c99799906699e68490bb47febbbf511b63348f9b4fa5311c3c583beaf9",
+      "size_bytes": 1018,
+      "repository_sha256": "65de86c99799906699e68490bb47febbbf511b63348f9b4fa5311c3c583beaf9",
+      "modified_on_import": false
+    },
+    {
+      "source": "object-detection-augmentation-lighting/VOCdevkit_Origin/xiugaimingzi.py",
+      "repository_path": "vision/augmentation/dataset_tools/xiugaimingzi.py",
+      "source_sha256": "77e63b40cb4b9058002127fd08637ae9401c29ccae8b48e80f91ff7ef04f0098",
+      "size_bytes": 3084,
+      "repository_sha256": "77e63b40cb4b9058002127fd08637ae9401c29ccae8b48e80f91ff7ef04f0098",
+      "modified_on_import": false
+    },
+    {
+      "source": "object-detection-augmentation-lighting/VOCdevkit_Origin/convert_annotations.py",
+      "repository_path": "vision/augmentation/dataset_tools/convert_annotations.py",
+      "source_sha256": "0a7f0cea2d05082077d575bdc91b3490b34c53e09dd46119d3077358ef8663ee",
+      "size_bytes": 2501,
+      "repository_sha256": "0a7f0cea2d05082077d575bdc91b3490b34c53e09dd46119d3077358ef8663ee",
+      "modified_on_import": false
+    },
+    {
+      "source": "object-detection-augmentation-lighting/VOCdevkit_Origin/1.py",
+      "repository_path": "vision/augmentation/dataset_tools/1.py",
+      "source_sha256": "aa7578b3793a070ae57ccfcb3d5d21c6a7fd6855fd7926b4fb1de378195a58e3",
+      "size_bytes": 4141,
+      "repository_sha256": "aa7578b3793a070ae57ccfcb3d5d21c6a7fd6855fd7926b4fb1de378195a58e3",
+      "modified_on_import": false
+    },
+    {
+      "source": "object-detection-augmentation-lighting/VOCdevkit_Origin/VOC2007/delete.py",
+      "repository_path": "vision/augmentation/dataset_tools/VOC2007_delete.py",
+      "source_sha256": "affbe4bfd081a35b289d6b63158f9f45254ae40865da1da467a4afc241460767",
+      "size_bytes": 2182,
+      "repository_sha256": "affbe4bfd081a35b289d6b63158f9f45254ae40865da1da467a4afc241460767",
+      "modified_on_import": false
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "method": "Python AST parse only; not firmware or training execution",
+  "python_files_parsed": 55,
+  "firmware_files_unchanged": 31,
+  "errors": []
+}
