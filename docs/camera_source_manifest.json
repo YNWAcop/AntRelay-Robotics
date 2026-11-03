@@ -1,0 +1,141 @@
+{
+  "source_archive": "D:\\admin\\xwechat_files\\wxid_lm8v3q1glsta22_d397\\msg\\file\\2026-11\\摄像头视觉.zip",
+  "archive_sha256": "523ee7f8842ec9c582c07aa0db8147b8466f77c82e811515b6b622d4d7472ea5",
+  "import_date": "2026-11-03",
+  "policy": "All 19 archive files copied byte-for-byte; source archive retained. No datasets in archive. Single car2/img_000.jpg retained as sample. Camera variants preserved; main.py is the default filename, not independently confirmed as the final car2 competition variant.",
+  "files": [
+    {
+      "archive_member": "摄像头视觉/car1/camera_init.py",
+      "repository_path": "vision/car1/camera_init.py",
+      "bytes": 1711,
+      "source_sha256": "8fb1c3c738907f0dd19f3e1c6d5cf0e7f231ac61be44e41b25992247e9cefd84",
+      "repository_sha256": "8fb1c3c738907f0dd19f3e1c6d5cf0e7f231ac61be44e41b25992247e9cefd84"
+    },
+    {
+      "archive_member": "摄像头视觉/car1/camera_profile.py",
+      "repository_path": "vision/car1/camera_profile.py",
+      "bytes": 220,
+      "source_sha256": "a89ea976efc7c3b733a5eef1d1d4e647e073b67fb98110a4fb2552c9b2295796",
+      "repository_sha256": "a89ea976efc7c3b733a5eef1d1d4e647e073b67fb98110a4fb2552c9b2295796"
+    },
+    {
+      "archive_member": "摄像头视觉/car1/competition_debug.py",
+      "repository_path": "vision/car1/competition_debug.py",
+      "bytes": 4249,
+      "source_sha256": "67817ed5a2b5c57b5414da7144408d61b89fe997e4e11e58893a76a8cc664cf2",
+      "repository_sha256": "67817ed5a2b5c57b5414da7144408d61b89fe997e4e11e58893a76a8cc664cf2"
+    },
+    {
+      "archive_member": "摄像头视觉/car1/config.py",
+      "repository_path": "vision/car1/config.py",
+      "bytes": 6131,
+      "source_sha256": "f69dcc48bc398fb6ab0ae9639b590df7d8469c9d81bcc0718bcf087addcf2166",
+      "repository_sha256": "f69dcc48bc398fb6ab0ae9639b590df7d8469c9d81bcc0718bcf087addcf2166"
+    },
+    {
+      "archive_member": "摄像头视觉/car1/main.py",
+      "repository_path": "vision/car1/main.py",
+      "bytes": 9650,
+      "source_sha256": "386cb3a458be632f8b5e01a6012ad0655977118488ff723e3a6e9f897c4e76e1",
+      "repository_sha256": "386cb3a458be632f8b5e01a6012ad0655977118488ff723e3a6e9f897c4e76e1"
+    },
+    {
+      "archive_member": "摄像头视觉/car1/model_detector.py",
+      "repository_path": "vision/car1/model_detector.py",
+      "bytes": 7113,
+      "source_sha256": "b8a23833383f78131ffb852a1cae7c958fd6f10ed407a5fa1a8ce3db82395cd8",
+      "repository_sha256": "b8a23833383f78131ffb852a1cae7c958fd6f10ed407a5fa1a8ce3db82395cd8"
+    },
+    {
+      "archive_member": "摄像头视觉/car1/protocol.py",
+      "repository_path": "vision/car1/protocol.py",
+      "bytes": 4619,
+      "source_sha256": "fbfd90ccfd00f0b2fd236828bee8185a04de62422eb804a6c3b651b26b61e59f",
+      "repository_sha256": "fbfd90ccfd00f0b2fd236828bee8185a04de62422eb804a6c3b651b26b61e59f"
+    },
+    {
+      "archive_member": "摄像头视觉/car1/README_原版纠正说明.txt",
+      "repository_path": "vision/car1/README_原版纠正说明.txt",
+      "bytes": 2055,
+      "source_sha256": "3b1af43745fc00dde2e84fed76fa9c8fc9032f67f5dcd7bba32041ee8363a87d",
+      "repository_sha256": "3b1af43745fc00dde2e84fed76fa9c8fc9032f67f5dcd7bba32041ee8363a87d"
+    },
+    {
+      "archive_member": "摄像头视觉/car1/target_filter.py",
+      "repository_path": "vision/car1/target_filter.py",
+      "bytes": 6989,
+      "source_sha256": "45c1349d7ae2db8e737b6bfeea0bc688ea30896c246a66f4bb3c60b93baaa078",
+      "repository_sha256": "45c1349d7ae2db8e737b6bfeea0bc688ea30896c246a66f4bb3c60b93baaa078"
+    },
+    {
+      "archive_member": "摄像头视觉/car1/vision_utils.py",
+      "repository_path": "vision/car1/vision_utils.py",
+      "bytes": 1988,
+      "source_sha256": "2e710b83546af424e78c56f71c3f23a1e33dc9a13db88fbe12e15b7c6d465f64",
+      "repository_sha256": "2e710b83546af424e78c56f71c3f23a1e33dc9a13db88fbe12e15b7c6d465f64"
+    },
+    {
+      "archive_member": "摄像头视觉/car1/yellow_line.py",
+      "repository_path": "vision/car1/yellow_line.py",
+      "bytes": 10919,
+      "source_sha256": "54441902489635a97a4df14b37e2c6e2b3fece9a4b94815353796badc30d1dd4",
+      "repository_sha256": "54441902489635a97a4df14b37e2c6e2b3fece9a4b94815353796badc30d1dd4"
+    },
+    {
+      "archive_member": "摄像头视觉/car1/yolo3_iou_smartcar_final_with_post_processing.tflite",
+      "repository_path": "vision/car1/yolo3_iou_smartcar_final_with_post_processing.tflite",
+      "bytes": 106864,
+      "source_sha256": "ec01cddaeb2fe59ba9f758a07c412eae47eb9b8fe5a289a83870ef1ad6977814",
+      "repository_sha256": "ec01cddaeb2fe59ba9f758a07c412eae47eb9b8fe5a289a83870ef1ad6977814"
+    },
+    {
+      "archive_member": "摄像头视觉/car2/cmm_cfg.csv",
+      "repository_path": "vision/car2/cmm_cfg.csv",
+      "bytes": 975,
+      "source_sha256": "7dd925592f18643aad057f70cc78458bbb19f6eef33bf0b11ce5c2fba0cb8fc9",
+      "repository_sha256": "7dd925592f18643aad057f70cc78458bbb19f6eef33bf0b11ce5c2fba0cb8fc9"
+    },
+    {
+      "archive_member": "摄像头视觉/car2/cmm_load.py",
+      "repository_path": "vision/car2/cmm_load.py",
+      "bytes": 1442,
+      "source_sha256": "4d9c3dee80261b12fbb13472984ab78d3d9af6d40bd1bf134b1ef376ddd1e263",
+      "repository_sha256": "4d9c3dee80261b12fbb13472984ab78d3d9af6d40bd1bf134b1ef376ddd1e263"
+    },
+    {
+      "archive_member": "摄像头视觉/car2/img_000.jpg",
+      "repository_path": "vision/car2/img_000.jpg",
+      "bytes": 10073,
+      "source_sha256": "99005dabc35c0075f81c154129b166ed985dbe68584687e72594fc65a105f8c9",
+      "repository_sha256": "99005dabc35c0075f81c154129b166ed985dbe68584687e72594fc65a105f8c9"
+    },
+    {
+      "archive_member": "摄像头视觉/car2/main.py",
+      "repository_path": "vision/car2/main.py",
+      "bytes": 7934,
+      "source_sha256": "60ce5676008fbe5fa4657c3867f8be097f75ffafd9ea35a005e6a5cb82a47b07",
+      "repository_sha256": "60ce5676008fbe5fa4657c3867f8be097f75ffafd9ea35a005e6a5cb82a47b07"
+    },
+    {
+      "archive_member": "摄像头视觉/car2/main111.py",
+      "repository_path": "vision/car2/main111.py",
+      "bytes": 17941,
+      "source_sha256": "27a0c7823a4f5ccb29a74622c1a3f8450d8b302203ec43a983e15864e796cdd4",
+      "repository_sha256": "27a0c7823a4f5ccb29a74622c1a3f8450d8b302203ec43a983e15864e796cdd4"
+    },
+    {
+      "archive_member": "摄像头视觉/car2/main111111111.py",
+      "repository_path": "vision/car2/main111111111.py",
+      "bytes": 18117,
+      "source_sha256": "a3d3bd2fd2fcda3924be5fc6483c602af74b5e03bc8446a432ecafe0ddc0a971",
+      "repository_sha256": "a3d3bd2fd2fcda3924be5fc6483c602af74b5e03bc8446a432ecafe0ddc0a971"
+    },
+    {
+      "archive_member": "摄像头视觉/car2/yolo3_iou_smartcar_final_with_post_processing.tflite",
+      "repository_path": "vision/car2/yolo3_iou_smartcar_final_with_post_processing.tflite",
+      "bytes": 106864,
+      "source_sha256": "7a342375247e1e962ba1d71b5c2eca086f0d24cd26f8a61019d1b138623b4b5e",
+      "repository_sha256": "7a342375247e1e962ba1d71b5c2eca086f0d24cd26f8a61019d1b138623b4b5e"
+    }
+  ]
+}

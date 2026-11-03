@@ -1,6 +1,8 @@
 {
+  "checked_date": "2026-11-03",
   "method": "Python AST parse only; not firmware or training execution",
-  "python_files_parsed": 55,
+  "python_files_parsed": 69,
   "firmware_files_unchanged": 31,
+  "camera_files_unchanged": 19,
   "errors": []
 }
